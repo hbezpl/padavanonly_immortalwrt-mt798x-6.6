@@ -127,4 +127,8 @@ git clone https://github.com/gaobin89/luci-app-timecontrol package/luci-app-time
 #sed -i '/$(eval $(call BuildPackage,$(PKG_NAME)))/s/^/#/' package/luci-app-timecontrol/luci-app-timecontrol/Makefile
 #sed -i 's/download-ci-llvm=true/download-ci-llvm=false/' feeds/packages/lang/rust/Makefile
 
+#arpbind启动脚本修改版
+rm -rf feeds/luci/applications/luci-app-arpbind/root/etc/init.d/arpbind
+mv files/diy/arp/arpbind feeds/luci/applications/luci-app-arpbind/root/etc/init.d
+
 rm -rf files/diy
