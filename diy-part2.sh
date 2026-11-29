@@ -131,4 +131,8 @@ git clone https://github.com/gaobin89/luci-app-timecontrol package/luci-app-time
 rm -rf feeds/luci/applications/luci-app-arpbind/root/etc/init.d/arpbind
 mv files/diy/arp/arpbind feeds/luci/applications/luci-app-arpbind/root/etc/init.d
 chmod +x feeds/luci/applications/luci-app-arpbind/root/etc/init.d/arpbind
+
+# hotplug脚本赋予执行权限
+chmod +x files/etc/hotplug.d/dhcp/10-arpbind
+
 rm -rf files/diy
