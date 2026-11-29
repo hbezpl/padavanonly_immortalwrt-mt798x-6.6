@@ -130,5 +130,5 @@ git clone https://github.com/gaobin89/luci-app-timecontrol package/luci-app-time
 #arpbind启动脚本修改版
 rm -rf feeds/luci/applications/luci-app-arpbind/root/etc/init.d/arpbind
 mv files/diy/arp/arpbind feeds/luci/applications/luci-app-arpbind/root/etc/init.d
-
+chmod +x feeds/luci/applications/luci-app-arpbind/root/etc/init.d/arpbind
 rm -rf files/diy
